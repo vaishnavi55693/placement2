@@ -1,0 +1,30 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.default {
+  background-color: var(--color-border-light);
+  color: var(--color-text-secondary);
+}
+
+.not-started {
+  background-color: var(--color-border-light);
+  color: var(--color-text-muted);
+}
+
+.in-progress {
+  background-color: rgba(154, 123, 79, 0.15);
+  color: var(--color-warning);
+}
+
+.shipped {
+  background-color: rgba(74, 103, 65, 0.15);
+  color: var(--color-success);
+}
